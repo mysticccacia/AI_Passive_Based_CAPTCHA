@@ -1,0 +1,5 @@
+{
+  "name": "Passive AI CAPTCHA System",
+  "description": "A production-ready passive bot detection system that classifies users as Human or Bot by analyzing behavioral patterns like mouse movements, clicks, and keystrokes using LSTM-inspired logic.",
+  "requestFramePermissions": []
+}

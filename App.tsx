@@ -29,8 +29,10 @@ const App: React.FC = () => {
     setState(CaptureState.ANALYZING);
     
     try {
+      console.log("Captured Data:", data);
       // Simulate/Call backend API
       const prediction = await analyzeBehavior(data);
+      console.log("Analysis Result:", prediction);
       setResult(prediction);
       setState(CaptureState.COMPLETED);
     } catch (error) {
